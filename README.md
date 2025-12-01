@@ -15,7 +15,7 @@ The simulation is based on the continuous-time stochastic process:
 $$dS_t = \mu S_t dt + \sigma S_t dW_t$$
 
 ## Visual Output
-![Simulation Result](result_graph.png)
+![Simulation Result](Figure_1.png)
 
 ## Technologies Used
 * Python 3.10+
